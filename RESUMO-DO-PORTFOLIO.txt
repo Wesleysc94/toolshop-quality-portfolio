@@ -21,9 +21,9 @@ CAMADAS DO PORTFOLIO
 
 PROJETOS PRINCIPAIS
 
-- toolshop-manual-quality
-- toolshop-api-quality-suite
-- toolshop-web-e2e-playwright
+- https://github.com/Wesleysc94/toolshop-manual-quality
+- https://github.com/Wesleysc94/toolshop-api-quality-suite
+- https://github.com/Wesleysc94/toolshop-web-e2e-playwright
 
 RESULTADOS DA PRIMEIRA FASE
 
@@ -46,4 +46,3 @@ COMO VALIDAR O PORTFOLIO
 - consultar o guia de revisao
 - abrir os tres projetos complementares
 - conferir os relatorios e evidencias de cada etapa
-

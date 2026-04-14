@@ -17,6 +17,12 @@ O objetivo deste repositorio e servir como ponto de entrada do portfolio, mostra
 - quais resultados foram obtidos em cada etapa
 - por onde comecar a leitura
 
+## Repositorios Publicos
+
+- [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
+- [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
+- [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
+
 ## Produto Central
 
 Todo o portfolio foi construido sobre o mesmo produto:
@@ -27,7 +33,7 @@ Todo o portfolio foi construido sobre o mesmo produto:
 
 ## Estrutura Do Portfolio
 
-### `toolshop-manual-quality`
+### [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
 
 Etapa de QA manual, com foco em:
 
@@ -43,7 +49,7 @@ Resultado principal:
 - `2` defeitos relevantes registrados
 - conclusao da etapa: `No Go`
 
-### `toolshop-api-quality-suite`
+### [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
 
 Etapa de automacao de API, com foco em:
 
@@ -57,7 +63,7 @@ Resultado principal:
 
 - `11` testes aprovados
 
-### `toolshop-web-e2e-playwright`
+### [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
 
 Etapa de automacao web E2E, com foco em:
 
@@ -88,6 +94,7 @@ Em conjunto, os tres projetos mostram:
 3. Consulte [docs/mapa-da-qualidade.md](./docs/mapa-da-qualidade.md).
 4. Veja [docs/visao-geral-do-produto.md](./docs/visao-geral-do-produto.md).
 5. Depois siga para os tres projetos complementares publicados separadamente.
+6. Acesse os repositorios publicos pelos links listados acima.
 
 ## Conteudo Deste Repositorio
 
