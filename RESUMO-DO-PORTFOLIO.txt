@@ -1,0 +1,49 @@
+TOOLSHOP QUALITY PORTFOLIO - RESUMO DO PORTFOLIO
+
+O QUE E ESTE REPOSITORIO
+
+Este repositorio apresenta a visao geral do portfolio de QA construido sobre o produto Practice Software Testing.
+
+OBJETIVO
+
+Organizar os projetos do portfolio em uma narrativa unica, mostrando:
+
+- o produto sob teste
+- as camadas de qualidade aplicadas
+- os principais resultados de cada etapa
+- como outra pessoa pode validar o trabalho
+
+CAMADAS DO PORTFOLIO
+
+- QA manual
+- automacao de API
+- automacao web com Playwright
+
+PROJETOS PRINCIPAIS
+
+- toolshop-manual-quality
+- toolshop-api-quality-suite
+- toolshop-web-e2e-playwright
+
+RESULTADOS DA PRIMEIRA FASE
+
+- a etapa manual registrou 2 defeitos relevantes e terminou com recomendacao No Go
+- a etapa de API terminou com 11 testes aprovados
+- a etapa web terminou com 5 testes aprovados
+
+O QUE ESTE PORTFOLIO MOSTRA
+
+- documentacao clara
+- organizacao de QA
+- pensamento baseado em risco
+- automacao de API
+- automacao web E2E
+
+COMO VALIDAR O PORTFOLIO
+
+- ler este resumo
+- ler o README principal
+- consultar o guia de revisao
+- abrir os tres projetos complementares
+- conferir os relatorios e evidencias de cada etapa
+

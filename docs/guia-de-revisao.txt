@@ -1,0 +1,47 @@
+GUIA DE REVISAO
+
+OBJETIVO
+
+Este repositorio serve como porta de entrada para o portfolio completo de QA.
+
+O foco aqui e ajudar outra pessoa a entender:
+
+- qual produto foi testado
+- quais camadas de qualidade foram construidas
+- quais resultados ja foram obtidos
+- como validar cada etapa
+
+ORDEM DE LEITURA RECOMENDADA
+
+1. Ler RESUMO-DO-PORTFOLIO.txt
+2. Ler README.md
+3. Ler docs/mapa-da-qualidade.md
+4. Ler docs/visao-geral-do-produto.md
+5. Abrir os tres projetos complementares:
+   - toolshop-manual-quality
+   - toolshop-api-quality-suite
+   - toolshop-web-e2e-playwright
+
+COMO VALIDAR CADA CAMADA
+
+QA manual:
+- revisar relatorios
+- revisar bug reports
+- revisar a recomendacao final da rodada
+
+API:
+- revisar testes
+- revisar relatorio
+- revisar evidencias
+
+Web:
+- revisar testes
+- revisar relatorio
+- revisar screenshots e saidas da rodada
+
+RESUMO ATUAL
+
+- a camada manual registrou 2 defeitos relevantes
+- a camada de API aprovou 11 testes
+- a camada web aprovou 5 testes
+

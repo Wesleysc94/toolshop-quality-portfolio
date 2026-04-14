@@ -1,0 +1,37 @@
+TOOLSHOP QUALITY PORTFOLIO - LEITURA INICIAL
+
+Este arquivo apresenta uma visao rapida do portfolio.
+
+VISAO GERAL
+
+- O portfolio principal esta organizado.
+- Os tres projetos centrais ja foram concluidos na primeira fase.
+- Todos usam o mesmo produto sob teste.
+- O material foi dividido em QA manual, API e automacao web.
+
+ORDEM DE LEITURA SUGERIDA
+
+1. RESUMO-DO-PORTFOLIO.txt
+   Apresenta a visao geral do portfolio em leitura curta.
+
+2. README.md
+   Mostra a narrativa principal e o papel de cada projeto.
+
+3. docs\guia-de-revisao.md
+   Mostra como revisar e validar o portfolio.
+
+4. docs\mapa-da-qualidade.md
+   Explica como as camadas se conectam.
+
+5. Projetos complementares
+   - toolshop-manual-quality
+   - toolshop-api-quality-suite
+   - toolshop-web-e2e-playwright
+
+COMO VALIDAR O PORTFOLIO
+
+- O produto testado e publico.
+- Os tres projetos trazem relatorios e evidencias reais.
+- Cada camada pode ser revisada separadamente.
+- O conjunto mostra uma estrategia de qualidade mais completa.
+
