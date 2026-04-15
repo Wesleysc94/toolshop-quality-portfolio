@@ -1,106 +1,141 @@
-# toolshop-quality-portfolio
+# 📦 toolshop-quality-portfolio
 
-Repositorio principal de apresentacao do portfolio de QA construido sobre o ecossistema **Practice Software Testing**.
+> Hub central do portfolio de QA construído sobre o ecossistema **Practice Software Testing**.
 
-Este material organiza o trabalho em tres frentes complementares:
+[![QA Manual](https://img.shields.io/badge/QA%20Manual-2%20defeitos-red)](https://github.com/Wesleysc94/toolshop-manual-quality)
+[![API Tests](https://img.shields.io/badge/API%20Tests-11%20aprovados-brightgreen)](https://github.com/Wesleysc94/toolshop-api-quality-suite)
+[![E2E Tests](https://img.shields.io/badge/E2E%20Tests-5%20aprovados-brightgreen)](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
 
-- QA manual
-- automacao de API
-- automacao web com Playwright
+---
 
-## Visao Geral
+## Por que este portfolio existe
 
-O objetivo deste repositorio e servir como ponto de entrada do portfolio, mostrando:
+Em vez de criar projetos isolados, escolhi testar **um único produto em três camadas diferentes** — manual, API e E2E — para mostrar como cada frente se complementa num processo real de QA.
 
-- qual produto foi testado
-- como o trabalho foi dividido por camadas
-- quais resultados foram obtidos em cada etapa
-- por onde comecar a leitura
+O produto escolhido foi o [Practice Software Testing](https://practicesoftwaretesting.com/), uma aplicação pública de e-commerce com API aberta.
 
-## Repositorios Publicos
+---
 
-- [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
-- [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
-- [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
+## Visão geral dos resultados
 
-## Produto Central
+```
+┌─────────────────────────────────────────────────────────┐
+│                   PRODUTO SOB TESTE                     │
+│          practicesoftwaretesting.com                     │
+├───────────────┬───────────────────┬─────────────────────┤
+│  QA MANUAL    │  AUTOMAÇÃO API    │  AUTOMAÇÃO WEB E2E  │
+│               │                   │                     │
+│  • Escopo     │  • Catálogo       │  • Navegação        │
+│  • Risco      │  • Autenticação   │  • Busca            │
+│  • Smoke      │  • Carrinho       │  • Login/Logout     │
+│  • Bugs       │  • Cenários neg.  │  • Checkout         │
+│  • Release    │                   │  • Cenário negativo │
+│               │                   │                     │
+│  2 defeitos   │  11 testes ✅      │  5 testes ✅         │
+│  No Go ❌     │  100% pass ✅      │  100% pass ✅        │
+└───────────────┴───────────────────┴─────────────────────┘
+```
 
-Todo o portfolio foi construido sobre o mesmo produto:
+---
 
-- Aplicacao web: https://practicesoftwaretesting.com/
-- API relacionada: https://api.practicesoftwaretesting.com
-- Referencia complementar: https://practiceautomatedtesting.com/api
+## Repositórios do portfolio
 
-## Estrutura Do Portfolio
+### 📋 [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
 
-### [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
+Etapa de QA manual. Contém:
 
-Etapa de QA manual, com foco em:
+- Definição de escopo funcional e análise de risco
+- Plano de testes e checklist smoke
+- Casos de teste organizados por área funcional
+- **2 bug reports** com passos de reprodução, severidade e evidência
+- Relatório de execução com reteste
+- Recomendação final da rodada: **No Go**
 
-- escopo funcional
-- plano de testes
-- analise de risco
-- checklist smoke
-- bug reports
-- recomendacao final da rodada
+**Por que isso importa:** Mostra capacidade de planejar uma rodada, executar com método, documentar falhas de forma clara e emitir parecer técnico independente.
 
-Resultado principal:
+### 🔌 [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
 
-- `2` defeitos relevantes registrados
-- conclusao da etapa: `No Go`
+Automação de API com **Python + pytest + httpx**. Contém:
 
-### [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
+- Testes de catálogo, autenticação, usuário autenticado e carrinho
+- Cenários negativos básicos (respostas de erro esperadas)
+- **11 testes aprovados** na rodada registrada
 
-Etapa de automacao de API, com foco em:
+**Por que isso importa:** Mostra capacidade de automatizar validações na camada de serviço, que é onde a maioria dos bugs de integração aparece.
 
-- catalogo
-- autenticacao
-- usuario autenticado
-- carrinho
-- cenarios negativos basicos
+### 🌐 [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
 
-Resultado principal:
+Automação web E2E com **Playwright + TypeScript**. Contém:
 
-- `11` testes aprovados
+- Testes de navegação, busca, login/logout, erro de login e checkout
+- Configuração Playwright com scripts de execução
+- Relatório de execução com evidências
+- **5 testes aprovados** (4 smoke + 1 negativo)
 
-### [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
+**Por que isso importa:** Mostra capacidade de automatizar fluxos críticos de usuário numa aplicação web real.
 
-Etapa de automacao web E2E, com foco em:
+---
 
-- navegacao
-- busca
-- login e logout
-- erro de login
-- checkout
+## Produto central
 
-Resultado principal:
+Todo o portfolio foi construído e executado sobre o mesmo produto:
 
-- `5` testes aprovados
+| Recurso | URL |
+|---|---|
+| Aplicação web | https://practicesoftwaretesting.com/ |
+| API principal | https://api.practicesoftwaretesting.com |
+| Referência complementar | https://practiceautomatedtesting.com/api |
 
-## O Que Este Portfolio Mostra
+---
 
-Em conjunto, os tres projetos mostram:
+## Como revisar este portfolio
 
-- documentacao clara
-- organizacao por risco
-- execucao manual
-- automacao de API
-- automacao web
+Se você é recrutador ou tech lead avaliando este trabalho, recomendo esta ordem:
 
-## Leitura Recomendada
+| Passo | O que fazer | Tempo estimado |
+|---|---|---|
+| 1 | Leia o [RESUMO-DO-PORTFOLIO.txt](RESUMO-DO-PORTFOLIO.txt) | 2 min |
+| 2 | Consulte o [guia de revisão](docs/guia-de-revisao.md) | 3 min |
+| 3 | Veja o [mapa da qualidade](docs/mapa-da-qualidade.md) | 2 min |
+| 4 | Abra o [manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality) e leia os bug reports | 5 min |
+| 5 | Confira os testes em [api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite) | 5 min |
+| 6 | Veja a suite E2E em [web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright) | 5 min |
 
-1. Comece por [RESUMO-DO-PORTFOLIO.txt](./RESUMO-DO-PORTFOLIO.txt).
-2. Leia [docs/guia-de-revisao.md](./docs/guia-de-revisao.md).
-3. Consulte [docs/mapa-da-qualidade.md](./docs/mapa-da-qualidade.md).
-4. Veja [docs/visao-geral-do-produto.md](./docs/visao-geral-do-produto.md).
-5. Depois siga para os tres projetos complementares publicados separadamente.
-6. Acesse os repositorios publicos pelos links listados acima.
+> ⏱️ **Revisão completa em ~22 minutos.**
 
-## Conteudo Deste Repositorio
+---
 
-- [RESUMO-DO-PORTFOLIO.txt](./RESUMO-DO-PORTFOLIO.txt): leitura curta do portfolio
-- [docs/visao-geral-do-produto.md](./docs/visao-geral-do-produto.md): contexto do produto sob teste
-- [docs/mapa-da-qualidade.md](./docs/mapa-da-qualidade.md): relacao entre as camadas
-- [docs/roadmap.md](./docs/roadmap.md): proximos passos do portfolio
-- [docs/guia-de-revisao.md](./docs/guia-de-revisao.md): trilha de leitura e validacao
-- [evidence/README.md](./evidence/README.md): indice das evidencias principais
+## Estrutura deste repositório
+
+```
+toolshop-quality-portfolio/
+├── README.md                    ← Você está aqui
+├── RESUMO-DO-PORTFOLIO.txt      ← Leitura rápida (2 min)
+├── 00-LEIA-PRIMEIRO.txt         ← Orientação inicial
+├── docs/
+│   ├── visao-geral-do-produto.md
+│   ├── mapa-da-qualidade.md
+│   ├── guia-de-revisao.md
+│   └── roadmap.md
+└── evidence/
+    └── README.md                ← Índice das evidências
+```
+
+---
+
+## Roadmap
+
+- [ ] Implementar Page Object Model na suite E2E
+- [ ] Adicionar CI/CD com GitHub Actions
+- [ ] Ampliar cobertura de testes de API (paginação, filtros)
+- [ ] Segundo projeto de portfolio sobre produto diferente
+- [ ] Testes de performance básicos
+
+---
+
+## Contato
+
+**Wesley Carvalho** — Analista de QA
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wesley%20Carvalho-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wesley-carvalho94/)
+[![Portfolio](https://img.shields.io/badge/WX%20Digital%20Studio-111?style=flat&logo=google-chrome&logoColor=white)](https://www.wxdigitalstudio.com.br)
