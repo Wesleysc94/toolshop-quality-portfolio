@@ -2,14 +2,14 @@
 
 ## Objetivo
 
-Este repositorio serve como porta de entrada para o portfolio completo de QA.
+Este repositorio e o ponto de entrada do **Case Study 1** do portfolio de QA.
 
 O foco aqui e ajudar outra pessoa a entender:
 
 - qual produto foi testado
-- quais camadas de qualidade foram construidas
-- quais resultados ja foram obtidos
-- como validar cada etapa
+- quais camadas de qualidade compoem o estudo de caso
+- quais resultados ja foram registrados
+- como revisar cada parte com rapidez
 
 ## Ordem de leitura recomendada
 
@@ -17,12 +17,12 @@ O foco aqui e ajudar outra pessoa a entender:
 2. Ler o `README.md`.
 3. Ler `docs/mapa-da-qualidade.md`.
 4. Ler `docs/visao-geral-do-produto.md`.
-5. Abrir os tres projetos complementares:
+5. Abrir os tres repositorios de apoio:
    - [toolshop-manual-quality](https://github.com/Wesleysc94/toolshop-manual-quality)
    - [toolshop-api-quality-suite](https://github.com/Wesleysc94/toolshop-api-quality-suite)
    - [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e2e-playwright)
 
-## Como validar cada camada
+## Como revisar cada camada
 
 ### QA manual
 
@@ -50,8 +50,13 @@ Abrir [toolshop-web-e2e-playwright](https://github.com/Wesleysc94/toolshop-web-e
 
 ## Resumo atual
 
-Na primeira fase do portfolio:
+No Case Study 1:
 
 - a camada manual registrou 2 defeitos relevantes
 - a camada de API aprovou 11 testes
 - a camada web aprovou 5 testes
+
+## Navegacao do portfolio
+
+- portfolio principal: [Wesleysc94](https://github.com/Wesleysc94/Wesleysc94)
+- outro estudo de caso: [swaglab-quality-suite](https://github.com/Wesleysc94/swaglab-quality-suite)

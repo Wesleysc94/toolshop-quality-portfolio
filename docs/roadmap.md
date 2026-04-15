@@ -1,17 +1,14 @@
 # Roadmap
 
-Esta primeira fase do portfolio ja cobre uma base solida de QA manual, API e automacao web.
+Este estudo de caso ja esta fechado como demonstracao de QA em 3 camadas sobre um unico produto.
 
-## Proximos passos naturais
+## Expansoes futuras possiveis
 
-- ampliar a suite de API para checkout e validacoes mais profundas
-- ampliar a suite web com filtros, favoritos e regressao critica
-- adicionar execucao em CI
-- organizar relatorios publicados de forma mais centralizada
-
-## Expansoes futuras
-
-- testes mobile
-- testes de performance
+- testes de performance basicos em fluxo critico
 - validacoes adicionais de acessibilidade
+- ampliacao da cobertura de API para filtros e contratos
+- publicacao de relatorios consolidados em um formato mais executivo
 
+## Observacao
+
+Estas expansoes sao complementares e nao mudam o objetivo principal deste case: demonstrar leitura de risco, execucao documentada e automacao em camadas complementares.

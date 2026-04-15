@@ -1,48 +1,47 @@
-TOOLSHOP QUALITY PORTFOLIO - RESUMO DO PORTFOLIO
+TOOLSHOP QUALITY PORTFOLIO - CASE STUDY 1
 
 O QUE E ESTE REPOSITORIO
 
-Este repositorio apresenta a visao geral do portfolio de QA construido sobre o produto Practice Software Testing.
+Este repositorio e o hub do primeiro estudo de caso do portfolio de QA.
 
 OBJETIVO
 
-Organizar os projetos do portfolio em uma narrativa unica, mostrando:
-
-- o produto sob teste
-- as camadas de qualidade aplicadas
-- os principais resultados de cada etapa
-- como outra pessoa pode validar o trabalho
-
-CAMADAS DO PORTFOLIO
+Organizar a revisao de um unico produto publico analisado em tres camadas:
 
 - QA manual
 - automacao de API
-- automacao web com Playwright
-
-PROJETOS PRINCIPAIS
-
-- https://github.com/Wesleysc94/toolshop-manual-quality
-- https://github.com/Wesleysc94/toolshop-api-quality-suite
-- https://github.com/Wesleysc94/toolshop-web-e2e-playwright
-
-RESULTADOS DA PRIMEIRA FASE
-
-- a etapa manual registrou 2 defeitos relevantes e terminou com recomendacao No Go
-- a etapa de API terminou com 11 testes aprovados
-- a etapa web terminou com 5 testes aprovados
-
-O QUE ESTE PORTFOLIO MOSTRA
-
-- documentacao clara
-- organizacao de QA
-- pensamento baseado em risco
-- automacao de API
 - automacao web E2E
 
-COMO VALIDAR O PORTFOLIO
+PRODUTO SOB TESTE
+
+- aplicacao web: https://practicesoftwaretesting.com/
+- API principal: https://api.practicesoftwaretesting.com
+- referencia complementar: https://practiceautomatedtesting.com/api
+
+RESULTADOS DO CASE
+
+- QA manual: 2 defeitos relevantes e recomendacao No Go
+- API: 11 testes aprovados
+- Web E2E: 5 testes aprovados
+
+REPOSITORIOS RELACIONADOS
+
+- toolshop-manual-quality
+- toolshop-api-quality-suite
+- toolshop-web-e2e-playwright
+
+COMO VALIDAR O CASE
 
 - ler este resumo
 - ler o README principal
 - consultar o guia de revisao
-- abrir os tres projetos complementares
+- abrir os tres repositorios de apoio
 - conferir os relatorios e evidencias de cada etapa
+
+PORTFOLIO PRINCIPAL
+
+- https://github.com/Wesleysc94/Wesleysc94
+
+OUTRO ESTUDO DE CASO
+
+- https://github.com/Wesleysc94/swaglab-quality-suite
