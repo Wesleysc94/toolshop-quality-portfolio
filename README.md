@@ -31,8 +31,8 @@ O produto escolhido foi o [Practice Software Testing](https://practicesoftwarete
 │  • Bugs       │  • Cenários neg.  │  • Checkout         │
 │  • Release    │                   │  • Cenário negativo │
 │               │                   │                     │
-│  2 defeitos   │  11 testes ✅      │  5 testes ✅         │
-│  No Go ❌     │  100% pass ✅      │  100% pass ✅        │
+│  2 defeitos   │  11 testes ✅     │  5 testes ✅       │
+│  No Go ❌     │  100% pass ✅     │  100% pass ✅      │
 └───────────────┴───────────────────┴─────────────────────┘
 ```
 
